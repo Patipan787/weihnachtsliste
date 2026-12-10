@@ -60,12 +60,21 @@ h2{font-size:clamp(30px,3.6vw,40px);font-weight:700;margin:0 0 6px}
 .go{font-size:15px;font-weight:600;color:var(--pine);text-underline-offset:3px;min-height:32px;display:inline-flex;align-items:center}
 .ft{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
 .ft.t{color:var(--ink);font-weight:600;font-size:16px}
-@media(min-width:761px){.col.lft{position:sticky;top:16px}}
+
 @media(max-width:760px){.shops .wrap{grid-template-columns:minmax(0,1fr)}}
 
 .notes{background:var(--mist)}
 .cmp{color:var(--muted);font-size:15px}
 .cmp p{margin:0}
+
+.pick{display:flex;gap:6px;margin-top:8px}
+.pick button{font:600 14px/1 Barlow,sans-serif;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;min-height:32px}
+.pick button[aria-pressed=true][data-v=ja]{background:var(--pine);border-color:var(--pine);color:#fff}
+.pick button[aria-pressed=true][data-v=vielleicht]{background:#d9a21b;border-color:#d9a21b;color:#1b1406}
+.pick button[aria-pressed=true][data-v=nein]{background:var(--muted);border-color:var(--muted);color:var(--bg)}
+.it.nein{opacity:.5}
+.sum .yes{margin:10px 0 0;padding-top:10px;border-top:1px solid color-mix(in srgb,#ffffff 18%,transparent);font-size:15px;color:#cfe0d6}
+.sum .yes b{color:#fff;font-size:17px}
 </style>
 </head>
 <body>
@@ -74,12 +83,13 @@ h2{font-size:clamp(30px,3.6vw,40px);font-weight:700;margin:0 0 6px}
   <div class="wrap">
     <div>
       <h1>Weihnachtsliste fürs E-MTB</h1>
-      <p class="lead">Neun Wünsche für das Fischer Montis 2.2 Active. Jeder Artikel ist beim günstigsten seriösen Angebot verlinkt, das sich am 10. Dezember 2026 finden ließ, Versand eingerechnet.</p>
+      <p class="lead">Zwölf Wünsche für mein Fischer Montis 2.2: Ersatz für kaputte Teile, Zubehör für Regen und Dunkelheit und ein paar Extras. Bei jedem Wunsch kannst du Ja, Vielleicht oder Nein antippen.</p>
     </div>
     <div class="sum">
       <p class="lbl">Gesamt mit Versand</p>
       <p class="big nw" id="sumBig">266,35 €</p>
-      <p class="sub" id="sumSub">Artikel 256,91 € und Versand 9,44 €</p>
+      <p class="sub" id="sumSub"></p>
+      <p class="yes">Mit Ja markiert: <b class="nw" id="yesSum">0,00 €</b></p>
     </div>
   </div>
 </header>
@@ -158,50 +168,56 @@ h2{font-size:clamp(30px,3.6vw,40px);font-weight:700;margin:0 0 6px}
     <a class="tag" href="#a7" style="left:19.05%;top:42.39%" title="Bremse hinten" aria-label="7 Bremse hinten">7</a>
     <a class="tag" href="#a8" style="left:74.40%;top:13.48%" title="Handyhalter" aria-label="8 Handyhalter">8</a>
     <a class="tag" href="#a9" style="left:83.93%;top:65.22%" title="Fahrradbrille" aria-label="9 Fahrradbrille">9</a>
+    <a class="tag" href="#a10" style="left:21.43%;top:78.26%" title="Speichenreflektoren" aria-label="10 Speichenreflektoren">10</a>
+    <a class="tag" href="#a11" style="left:35.71%;top:73.91%" title="Kettenöl" aria-label="11 Kettenöl">11</a>
+    <a class="tag" href="#a12" style="left:61.31%;top:29.35%" title="Handschuhe" aria-label="12 Handschuhe">12</a>
   </div>
 </section>
 
 <section class="band shops">
   <div class="wrap">
     <div class="intro">
-      <h2>Bestellplan nach Shops</h2>
-      <p>Drei Bestellungen. Die vier Fischer-Artikel gehen zusammen in eine, so fällt dort kein Versand an.</p>
+      <h2>Wünsche nach Shop</h2>
+      <p>Drei Shops, also drei Bestellungen. Deine Auswahl bleibt in diesem Browser gespeichert.</p>
     </div>
     <div class="col lft">
       <article class="shop" data-ship="495" data-free="5000">
         <h3>fischer-bike.com</h3>
-        <p class="meta">Offizieller Fischer-Shop. Ab 50 € versandkostenfrei.</p>
+        <p class="meta">Offizieller Fischer-Shop. Ab 50 € ohne Versandkosten.</p>
         <ol>
-          <li class="it" id="a1" data-p="2299"><span class="no">1</span><div><div class="nm">LED-Akku Frontlicht 110 Lux</div><p>Ersatz für das kaputte Vorderlicht. Akkulicht mit USB-C und Universalhalter, laut Shop StVZO-konform.</p><div class="row2"><span class="pill">passt</span><a class="go" href="https://fischer-bike.com/de-de/fischer-led-akku-frontlicht-110-lux?c=328">Zum Shop</a></div></div><span class="pr nw">22,99 €</span></li>
-          <li class="it" id="a3" data-p="1099"><span class="no">3</span><div><div class="nm">Standpumpe Alu mit Manometer</div><p>Für Auto-, Dunlop- und Sclaverand-Ventil, bis 8 bar.</p><div class="row2"><span class="pill">passt</span><a class="go" href="https://fischer-bike.com/de-de/fischer-standpumpe-aluminium-mit-manometer?c=55">Zum Shop</a></div></div><span class="pr nw">10,99 €</span></li>
-          <li class="it" id="a4" data-p="2099"><span class="no">4</span><div><div class="nm">Sattel Touren R.E.Med Memory Foam</div><p>Der Shop nennt keine Modelle. Der Sattel hat die übliche Klemmung.</p><div class="row2"><span class="pill">wahrscheinlich</span><a class="go" href="https://fischer-bike.com/de-de/fischer-sattel-touren-r.e.med-memory-foam">Zum Shop</a></div></div><span class="pr nw">20,99 €</span></li>
-          <li class="it" id="a5" data-p="2499"><span class="no">5</span><div><div class="nm">Nigrin Bike-Care Pflege-Eimer</div><p>Fahrradreiniger 1 l, Kettenreiniger 300 ml, Pflegeöl 100 ml und Schwamm im Eimer mit Deckel.</p><div class="row2"><span class="pill">passt</span><a class="go" href="https://fischer-bike.com/de-de/nigrin-bike-care-pflege-eimer-ketten-reiniger-bike-und-fahrradreiniger-pflegeoel-und-schwamm">Zum Shop</a></div></div><span class="pr nw">24,99 €</span></li>
+          <li class="it" id="a1" data-p="2299"><span class="no">1</span><div><div class="nm">LED-Akku-Frontlicht 110 Lux</div><p>Ersatz für das kaputte Vorderlicht. Lädt per USB-C und ist für die Straße zugelassen (StVZO).</p><div class="row2"><a class="go" href="https://fischer-bike.com/de-de/fischer-led-akku-frontlicht-110-lux?c=328">Zum Shop</a></div><div class="pick" role="group" aria-label="Kaufen?"><button type="button" data-v="ja" aria-pressed="false">Ja</button><button type="button" data-v="vielleicht" aria-pressed="false">Vielleicht</button><button type="button" data-v="nein" aria-pressed="false">Nein</button></div></div><span class="pr nw">22,99 €</span></li>
+          <li class="it" id="a3" data-p="1099"><span class="no">3</span><div><div class="nm">Standpumpe mit Manometer</div><p>Aus Aluminium, mit Druckanzeige bis 8 bar, für alle üblichen Ventile.</p><div class="row2"><a class="go" href="https://fischer-bike.com/de-de/fischer-standpumpe-aluminium-mit-manometer?c=55">Zum Shop</a></div><div class="pick" role="group" aria-label="Kaufen?"><button type="button" data-v="ja" aria-pressed="false">Ja</button><button type="button" data-v="vielleicht" aria-pressed="false">Vielleicht</button><button type="button" data-v="nein" aria-pressed="false">Nein</button></div></div><span class="pr nw">10,99 €</span></li>
+          <li class="it" id="a4" data-p="2099"><span class="no">4</span><div><div class="nm">Sattel Touren R.E.Med</div><p>Tourensattel mit Memory-Schaum, bequemer auf längeren Strecken.</p><div class="row2"><a class="go" href="https://fischer-bike.com/de-de/fischer-sattel-touren-r.e.med-memory-foam">Zum Shop</a></div><div class="pick" role="group" aria-label="Kaufen?"><button type="button" data-v="ja" aria-pressed="false">Ja</button><button type="button" data-v="vielleicht" aria-pressed="false">Vielleicht</button><button type="button" data-v="nein" aria-pressed="false">Nein</button></div></div><span class="pr nw">20,99 €</span></li>
+          <li class="it" id="a5" data-p="2499"><span class="no">5</span><div><div class="nm">Nigrin Pflege-Eimer</div><p>Fahrradreiniger, Kettenreiniger, Pflegeöl und Schwamm in einem Eimer mit Deckel.</p><div class="row2"><a class="go" href="https://fischer-bike.com/de-de/nigrin-bike-care-pflege-eimer-ketten-reiniger-bike-und-fahrradreiniger-pflegeoel-und-schwamm">Zum Shop</a></div><div class="pick" role="group" aria-label="Kaufen?"><button type="button" data-v="ja" aria-pressed="false">Ja</button><button type="button" data-v="vielleicht" aria-pressed="false">Vielleicht</button><button type="button" data-v="nein" aria-pressed="false">Nein</button></div></div><span class="pr nw">24,99 €</span></li>
         </ol>
-        <div class="ft"><span>Versand</span><span class="nw sh">0,00 €</span></div>
-        <div class="ft t"><span>Bestellung</span><span class="nw st">79,96 €</span></div>
+        <div class="ft"><span>Versand</span><span class="nw sh"></span></div>
+        <div class="ft t"><span>Bestellung</span><span class="nw st"></span></div>
       </article>
     </div>
     <div class="col">
       <article class="shop" data-ship="495" data-free="0">
         <h3>fischer-ersatzteile.de</h3>
-        <p class="meta">Ersatzteilshop für Fischer-Räder. Versand 4,95 €.</p>
+        <p class="meta">Ersatzteile für Fischer-Räder. Versand 4,95 €.</p>
         <ol>
-          <li class="it" id="a6" data-p="5999"><span class="no">6</span><div><div class="nm">Display LCD D18, CAN-Bus, Bluetooth</div><p>Vom Fischer-Kundenservice für dieses Rad empfohlen.</p><div class="row2"><span class="pill">von Fischer bestätigt</span><a class="go" href="https://www.fischer-ersatzteile.de/DISPLAY-LCD-D18-CAN-Bus-Bluetooth/65336">Zum Shop</a></div></div><span class="pr nw">59,99 €</span></li>
-          <li class="it" id="a7" data-p="2899"><span class="no">7</span><div><div class="nm">Scheibenbremse hinten, Shimano, vormontiert</div><p>Hebel, Leitung (1700 mm) und Bremssattel, nur als komplettes Set erhältlich. Einbau besser in einer Werkstatt.</p><div class="row2"><span class="pill">von Fischer bestätigt</span><a class="go" href="https://www.fischer-ersatzteile.de/Scheibenbremsanlage-HR-vormontiert-Shimano/65806">Zum Shop</a></div></div><span class="pr nw">28,99 €</span></li>
+          <li class="it" id="a6" data-p="5999"><span class="no">6</span><div><div class="nm">Display D18</div><p>Ersatz für das kaputte Display. Der Fischer-Kundenservice hat genau dieses Modell empfohlen.</p><div class="row2"><a class="go" href="https://www.fischer-ersatzteile.de/DISPLAY-LCD-D18-CAN-Bus-Bluetooth/65336">Zum Shop</a></div><div class="pick" role="group" aria-label="Kaufen?"><button type="button" data-v="ja" aria-pressed="false">Ja</button><button type="button" data-v="vielleicht" aria-pressed="false">Vielleicht</button><button type="button" data-v="nein" aria-pressed="false">Nein</button></div></div><span class="pr nw">59,99 €</span></li>
+          <li class="it" id="a7" data-p="2899"><span class="no">7</span><div><div class="nm">Scheibenbremse hinten</div><p>Ersatz für die kaputte Hinterradbremse, als komplettes Set. Einbauen sollte sie eine Werkstatt.</p><div class="row2"><a class="go" href="https://www.fischer-ersatzteile.de/Scheibenbremsanlage-HR-vormontiert-Shimano/65806">Zum Shop</a></div><div class="pick" role="group" aria-label="Kaufen?"><button type="button" data-v="ja" aria-pressed="false">Ja</button><button type="button" data-v="vielleicht" aria-pressed="false">Vielleicht</button><button type="button" data-v="nein" aria-pressed="false">Nein</button></div></div><span class="pr nw">28,99 €</span></li>
         </ol>
-        <div class="ft"><span>Versand</span><span class="nw sh">4,95 €</span></div>
-        <div class="ft t"><span>Bestellung</span><span class="nw st">93,93 €</span></div>
+        <div class="ft"><span>Versand</span><span class="nw sh"></span></div>
+        <div class="ft t"><span>Bestellung</span><span class="nw st"></span></div>
       </article>
       <article class="shop" data-ship="449" data-free="9900">
         <h3>bike-discount.de</h3>
-        <p class="meta">Schloss, Handyhalter und Brille in einem Paket. Versand 4,49 €, ab 99 € kostenlos.</p>
+        <p class="meta">Versand 4,49 €, ab 99 € kostenlos.</p>
         <ol>
-          <li class="it" id="a2" data-p="4999"><span class="no">2</span><div><div class="nm">Bügelschloss ABUS Granit 460 mit Halter USH460</div><p>Stiftung Warentest 3/2025: gut (2,3). Der Halter passt an runde Rohre von 15 bis 35 mm, vorher am Rahmen messen. Für dickere Rohre gibt es das Schloss auch mit Halter SH B (20 bis 55 mm).</p><div class="row2"><span class="pill w">Rohr messen</span><a class="go" href="https://www.bike-discount.de/en/abus-granit-460/230-u-lock-incl.-ush460-bracket">Zum Shop</a></div></div><span class="pr nw">49,99 €</span></li>
-          <li class="it" id="a8" data-p="2199"><span class="no">8</span><div><div class="nm">Handyhalter SKS Smartgrab 360</div><p>UVP 24,99 €. Für Lenker bis 35 mm, der des Montis hat 31,8 mm.</p><div class="row2"><span class="pill">passt</span><a class="go" href="https://www.bike-discount.de/en/sks-germany-smartgrab-360-smartphone-holder">Zum Shop</a></div></div><span class="pr nw">21,99 €</span></li>
-          <li class="it" id="a9" data-p="1599"><span class="no">9</span><div><div class="nm">Fahrradbrille uvex sportstyle 223, schwarz</div><p>Weiche Nasenpads und weiche Bügelenden, UVP 24,95 €. Die verspiegelten Gläser (S3) sind für Tageslicht. Für Dämmerung gibt es die Version black grey/clear.</p><div class="row2"><span class="pill">unabhängig vom Rad</span><a class="go" href="https://www.bike-discount.de/de/uvex-sportstyle-223-sportbrille-2">Zum Shop</a></div></div><span class="pr nw">15,99 €</span></li>
+          <li class="it" id="a2" data-p="4999"><span class="no">2</span><div><div class="nm">Bügelschloss ABUS Granit 460</div><p>Mit Halter für den Rahmen. Bei der Stiftung Warentest 3/2025 mit „gut“ (2,3) bewertet.</p><div class="row2"><a class="go" href="https://www.bike-discount.de/en/abus-granit-460/230-u-lock-incl.-ush460-bracket">Zum Shop</a></div><div class="pick" role="group" aria-label="Kaufen?"><button type="button" data-v="ja" aria-pressed="false">Ja</button><button type="button" data-v="vielleicht" aria-pressed="false">Vielleicht</button><button type="button" data-v="nein" aria-pressed="false">Nein</button></div></div><span class="pr nw">49,99 €</span></li>
+          <li class="it" id="a8" data-p="2199"><span class="no">8</span><div><div class="nm">Handyhalter SKS Smartgrab</div><p>Hält das Handy am Lenker, zum Beispiel für die Navigation.</p><div class="row2"><a class="go" href="https://www.bike-discount.de/en/sks-germany-smartgrab-360-smartphone-holder">Zum Shop</a></div><div class="pick" role="group" aria-label="Kaufen?"><button type="button" data-v="ja" aria-pressed="false">Ja</button><button type="button" data-v="vielleicht" aria-pressed="false">Vielleicht</button><button type="button" data-v="nein" aria-pressed="false">Nein</button></div></div><span class="pr nw">21,99 €</span></li>
+          <li class="it" id="a9" data-p="1599"><span class="no">9</span><div><div class="nm">Fahrradbrille uvex sportstyle 223</div><p>In Schwarz, mit weichen Nasenpads. Die dunklen Gläser sind für Tageslicht.</p><div class="row2"><a class="go" href="https://www.bike-discount.de/de/uvex-sportstyle-223-sportbrille-2">Zum Shop</a></div><div class="pick" role="group" aria-label="Kaufen?"><button type="button" data-v="ja" aria-pressed="false">Ja</button><button type="button" data-v="vielleicht" aria-pressed="false">Vielleicht</button><button type="button" data-v="nein" aria-pressed="false">Nein</button></div></div><span class="pr nw">15,99 €</span></li>
+          <li class="it" id="a10" data-p="1399"><span class="no">10</span><div><div class="nm">Speichenreflektoren Büchel Sekuclip</div><p>72 Reflektor-Clips für die Speichen, StVZO-zugelassen. Reichen für beide Räder.</p><div class="row2"><a class="go" href="https://www.bike-discount.de/en/buechel-3m-scotchlite-sekuclip-60mm-spoke-reflectors-72-pieces-1">Zum Shop</a></div><div class="pick" role="group" aria-label="Kaufen?"><button type="button" data-v="ja" aria-pressed="false">Ja</button><button type="button" data-v="vielleicht" aria-pressed="false">Vielleicht</button><button type="button" data-v="nein" aria-pressed="false">Nein</button></div></div><span class="pr nw">13,99 €</span></li>
+          <li class="it" id="a11" data-p="599"><span class="no">11</span><div><div class="nm">Kettenöl Muc-Off Wet Lube</div><p>50 ml Kettenöl für Regen und nasse Straßen.</p><div class="row2"><a class="go" href="https://www.bike-discount.de/en/muc-off-wet-lube-chain-oil-for-wet">Zum Shop</a></div><div class="pick" role="group" aria-label="Kaufen?"><button type="button" data-v="ja" aria-pressed="false">Ja</button><button type="button" data-v="vielleicht" aria-pressed="false">Vielleicht</button><button type="button" data-v="nein" aria-pressed="false">Nein</button></div></div><span class="pr nw">5,99 €</span></li>
+          <li class="it" id="a12" data-p="4499"><span class="no">12</span><div><div class="nm">Handschuhe GripGrab Waterproof Thermal</div><p>Wasserdicht und gefüttert, für Regen und Kälte. Die Größe bitte bei mir erfragen.</p><div class="row2"><a class="go" href="https://www.bike-discount.de/en/gripgrab-waterproof-knitted-thermal-gloves">Zum Shop</a></div><div class="pick" role="group" aria-label="Kaufen?"><button type="button" data-v="ja" aria-pressed="false">Ja</button><button type="button" data-v="vielleicht" aria-pressed="false">Vielleicht</button><button type="button" data-v="nein" aria-pressed="false">Nein</button></div></div><span class="pr nw">44,99 €</span></li>
         </ol>
-        <div class="ft"><span>Versand</span><span class="nw sh">4,49 €</span></div>
-        <div class="ft t"><span>Bestellung</span><span class="nw st">92,46 €</span></div>
+        <div class="ft"><span>Versand</span><span class="nw sh"></span></div>
+        <div class="ft t"><span>Bestellung</span><span class="nw st"></span></div>
       </article>
     </div>
   </div>
@@ -227,6 +243,29 @@ h2{font-size:clamp(30px,3.6vw,40px);font-weight:700;margin:0 0 6px}
   }
   document.getElementById('sumBig').textContent = eur(goods + ship);
   document.getElementById('sumSub').textContent = 'Artikel ' + eur(goods) + ' und Versand ' + eur(ship);
+
+  const KEY = 'weihnachtsliste-wahl';
+  let wahl = {};
+  try { wahl = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+  const show = () => {
+    let yes = 0;
+    for (const li of document.querySelectorAll('.it')) {
+      const v = wahl[li.id];
+      li.classList.toggle('nein', v === 'nein');
+      for (const b of li.querySelectorAll('.pick button')) b.setAttribute('aria-pressed', String(b.dataset.v === v));
+      if (v === 'ja') yes += Number(li.dataset.p);
+    }
+    document.getElementById('yesSum').textContent = eur(yes);
+  };
+  document.addEventListener('click', e => {
+    const b = e.target.closest('.pick button');
+    if (!b) return;
+    const id = b.closest('.it').id;
+    wahl[id] = wahl[id] === b.dataset.v ? undefined : b.dataset.v;
+    try { localStorage.setItem(KEY, JSON.stringify(wahl)); } catch (e) {}
+    show();
+  });
+  show();
 }
 </script>
 </body>
