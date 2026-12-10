@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weihnachtsliste fürs E-MTB</title>
+<meta name="description" content="Weihnachtsliste mit Zubehör und Ersatzteilen für ein Fischer Montis 2.2 Active, mit Preisen, Shops und Versand.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1410);--ink:light-dark(#13201a,#e8f0ea);--muted:light-dark(#4b5c53,#a8b8ae);--pine:light-dark(#215a45,#5fa585);--deep:light-dark(#163d2f,#10261c);--mist:light-dark(#e4eee8,#132119);--line:light-dark(#d3dfd8,#27382f);--red:light-dark(#c8281e,#ff6b5d);--tyre:light-dark(#1d2420,#7d8c84);--steel:light-dark(#9aa7a0,#6e7c75);--dark:light-dark(#252d29,#39443e)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:-.01em;line-height:1.05}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.nw{white-space:nowrap;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.head{background:var(--deep);color:#f2f7f3}
+.head .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end}
+h1{font-size:clamp(36px,5vw,52px);font-weight:700;margin:0 0 12px;text-wrap:balance}
+.lead{margin:0;max-width:56ch;color:#cfe0d6;font-size:17px}
+.sum{background:color-mix(in srgb,#ffffff 8%,transparent);border:1px solid color-mix(in srgb,#ffffff 18%,transparent);border-radius:14px;padding:20px 22px}
+.sum .lbl{font-size:15px;color:#cfe0d6;margin:0}
+.big{font-size:clamp(44px,6vw,64px);font-weight:700;margin:2px 0 4px;white-space:nowrap}
+.sum .sub{margin:0;font-size:15px;color:#cfe0d6}
+@media(max-width:760px){.head .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.pic{background:var(--mist);padding-block:clamp(16px,3vw,40px)}
+.fig{position:relative;max-width:900px;margin:0 auto;aspect-ratio:840/460}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+.tag{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font:700 16px/30px "Barlow Condensed",sans-serif;text-align:center;text-decoration:none;box-shadow:0 0 0 3px var(--mist)}
+.tag:hover,.tag:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.lead-l{stroke:var(--ink);stroke-width:1.6;opacity:.55}
+.snow circle{fill:#fff;opacity:.8;animation:fall 9s linear infinite}
+@keyframes fall{from{transform:translateY(-20px)}to{transform:translateY(470px)}}
+@media(max-width:600px){.tag{width:24px;height:24px;font-size:14px;line-height:24px;box-shadow:0 0 0 2px var(--mist)}}
+
+.shops .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start}
+h2{font-size:clamp(30px,3.6vw,40px);font-weight:700;margin:0 0 6px}
+.intro{grid-column:1/-1}
+.intro p{margin:0;color:var(--muted);max-width:68ch}
+.col{display:grid;gap:28px}
+.shop{border:1px solid var(--line);border-radius:14px;padding:18px 20px 14px}
+.shop h3{font-size:26px;font-weight:700;margin:0}
+.shop .meta{margin:2px 0 8px;color:var(--muted);font-size:15px}
+.shop ol{list-style:none;margin:0;padding:0}
+.it{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-top:1px solid var(--line);scroll-margin-top:24px}
+.it:target{background:color-mix(in srgb,var(--red) 10%,transparent);border-radius:8px}
+.no{width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font:700 15px/26px "Barlow Condensed",sans-serif;text-align:center;margin-top:1px}
+.nm{font-weight:600;font-size:17px;line-height:1.3}
+.it p{margin:2px 0 0;font-size:15px;color:var(--muted)}
+.pr{font-weight:600;font-size:17px;text-align:right}
+.row2{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:6px}
+.pill{font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;background:color-mix(in srgb,var(--pine) 16%,transparent);color:var(--pine)}
+.pill.w{background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red)}
+.go{font-size:15px;font-weight:600;color:var(--pine);text-underline-offset:3px;min-height:32px;display:inline-flex;align-items:center}
+.ft{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+.ft.t{color:var(--ink);font-weight:600;font-size:16px}
+@media(min-width:761px){.col.lft{position:sticky;top:16px}}
+@media(max-width:760px){.shops .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.notes{background:var(--mist)}
+.cmp{color:var(--muted);font-size:15px}
+.cmp p{margin:0}
+</style>
+</head>
+<body>
+
+<header class="band head">
+  <div class="wrap">
+    <div>
+      <h1>Weihnachtsliste fürs E-MTB</h1>
+      <p class="lead">Neun Wünsche für das Fischer Montis 2.2 Active. Jeder Artikel ist beim günstigsten seriösen Angebot verlinkt, das sich am 10. Dezember 2026 finden ließ, Versand eingerechnet.</p>
+    </div>
+    <div class="sum">
+      <p class="lbl">Gesamt mit Versand</p>
+      <p class="big nw" id="sumBig">266,35 €</p>
+      <p class="sub" id="sumSub">Artikel 256,91 € und Versand 9,44 €</p>
+    </div>
+  </div>
+</header>
+
+<section class="pic band" aria-label="Zeichnung des Rads mit den Wünschen">
+  <div class="fig">
+    <svg viewBox="0 0 840 460" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Fischer Montis 2.2 als Zeichnung, mit nummerierten Teilen">
+      <defs>
+        <line id="sp" x1="0" y1="-20" x2="0" y2="-86" stroke="var(--steel)" stroke-width="1.6"/>
+        <g id="spokes"><use href="#sp"/><use href="#sp" transform="rotate(30)"/><use href="#sp" transform="rotate(60)"/><use href="#sp" transform="rotate(90)"/><use href="#sp" transform="rotate(120)"/><use href="#sp" transform="rotate(150)"/><use href="#sp" transform="rotate(180)"/><use href="#sp" transform="rotate(210)"/><use href="#sp" transform="rotate(240)"/><use href="#sp" transform="rotate(270)"/><use href="#sp" transform="rotate(300)"/><use href="#sp" transform="rotate(330)"/></g>
+        <linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#ffe680" stop-opacity=".75"/><stop offset="1" stop-color="#ffe680" stop-opacity="0"/></linearGradient>
+        <linearGradient id="lens" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6b64"/><stop offset="1" stop-color="#1c2420"/></linearGradient>
+        <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fc6a4"/><stop offset="1" stop-color="#2f6e57"/></linearGradient>
+      </defs>
+      <g class="snow"><circle cx="60" cy="40" r="3"/><circle cx="170" cy="90" r="2" style="animation-delay:-2s"/><circle cx="300" cy="20" r="2.5" style="animation-delay:-5s"/><circle cx="440" cy="60" r="2" style="animation-delay:-1s"/><circle cx="520" cy="10" r="3" style="animation-delay:-6s"/><circle cx="700" cy="50" r="2.5" style="animation-delay:-3s"/><circle cx="790" cy="120" r="2" style="animation-delay:-7s"/><circle cx="250" cy="200" r="2" style="animation-delay:-4s"/><circle cx="620" cy="230" r="2.5" style="animation-delay:-8s"/></g>
+      <ellipse cx="410" cy="424" rx="330" ry="10" fill="var(--ink)" opacity=".08"/>
+      <line x1="0" y1="420" x2="840" y2="420" stroke="var(--line)" stroke-width="2"/>
+      <polygon points="592,141 592,154 720,182 720,112" fill="url(#beam)"/>
+      <g transform="translate(230,320)"><use href="#spokes"/><circle r="90" fill="none" stroke="var(--steel)" stroke-width="4"/><circle r="98" fill="none" stroke="var(--tyre)" stroke-width="14"/></g>
+      <g transform="translate(590,320)"><use href="#spokes"/><circle r="90" fill="none" stroke="var(--steel)" stroke-width="4"/><circle r="98" fill="none" stroke="var(--tyre)" stroke-width="14"/></g>
+      <path d="M380 308 L230 310 M380 352 L230 330" stroke="var(--dark)" stroke-width="3"/>
+      <circle cx="380" cy="330" r="22" fill="none" stroke="var(--dark)" stroke-width="5"/>
+      <path d="M380 330 L398 372" stroke="var(--dark)" stroke-width="8" stroke-linecap="round"/>
+      <rect x="388" y="370" width="24" height="7" rx="2" fill="var(--dark)"/>
+      <g fill="none" stroke-linecap="round">
+        <path d="M380 330 L230 320 M356 186 L230 320" stroke="var(--pine)" stroke-width="10"/>
+        <path d="M380 330 L352 165" stroke="var(--pine)" stroke-width="15"/>
+        <path d="M356 180 L530 158" stroke="var(--pine)" stroke-width="14"/>
+        <path d="M380 330 L542 195" stroke="var(--pine)" stroke-width="22"/>
+        <path d="M392 300 L502 208" stroke="var(--dark)" stroke-width="16"/>
+        <path d="M396 294 L498 209" stroke="#ffffff" stroke-opacity=".18" stroke-width="3"/>
+        <path d="M360 176 L524 156 M384 322 L540 192" stroke="#ffffff" stroke-opacity=".22" stroke-width="3"/>
+        <path d="M530 150 L545 205" stroke="var(--pine)" stroke-width="16"/>
+        <path d="M545 205 L566 256" stroke="var(--steel)" stroke-width="10"/>
+        <path d="M566 256 L590 320" stroke="var(--dark)" stroke-width="14"/>
+      </g>
+      <circle cx="230" cy="320" r="25" fill="none" stroke="var(--steel)" stroke-width="4"/>
+      <circle cx="230" cy="320" r="17" fill="var(--dark)"/>
+      <rect x="201" y="294" width="22" height="13" rx="3" fill="var(--dark)" transform="rotate(45 212 300)"/>
+      <circle cx="590" cy="320" r="27" fill="none" stroke="var(--steel)" stroke-width="4"/>
+      <circle cx="590" cy="320" r="7" fill="var(--dark)"/>
+      <rect x="560" y="290" width="22" height="13" rx="3" fill="var(--dark)" transform="rotate(30 571 296)"/>
+      <path d="M352 165 L346 138" stroke="var(--steel)" stroke-width="8" stroke-linecap="round"/>
+      <path d="M298 133 Q306 121 336 123 L392 125 Q399 131 390 136 L322 141 Q300 142 298 133Z" fill="var(--dark)"/>
+      <g transform="rotate(-10 384 248)"><path d="M372 266 V234 Q372 220 385 220 Q398 220 398 234 V266" fill="none" stroke="var(--dark)" stroke-width="6"/><rect x="364" y="262" width="42" height="12" rx="5" fill="var(--dark)"/><rect x="368" y="264" width="30" height="3" rx="1.5" fill="#ffffff" opacity=".25"/></g>
+      <path d="M530 150 L560 140" stroke="var(--dark)" stroke-width="9" stroke-linecap="round"/>
+      <path d="M560 140 L538 127" stroke="var(--dark)" stroke-width="10" stroke-linecap="round"/>
+      <path d="M556 136 L584 146" stroke="var(--steel)" stroke-width="4" stroke-linecap="round"/>
+      <rect x="540" y="110" width="20" height="13" rx="2" fill="var(--dark)"/><rect x="543" y="113" width="14" height="7" rx="1" fill="url(#scr)"/>
+      <path d="M562 132 L566 120" stroke="var(--steel)" stroke-width="4"/>
+      <rect x="546" y="96" width="44" height="25" rx="4" fill="var(--dark)"/><rect x="549" y="99" width="38" height="19" rx="2" fill="url(#scr)"/>
+      <path d="M546 104 h-3 v10 h3 M590 104 h3 v10 h-3" stroke="var(--steel)" stroke-width="2" fill="none"/>
+      <rect x="568" y="141" width="24" height="12" rx="3" fill="var(--dark)"/><circle cx="590" cy="147" r="4" fill="#fff3b0"/>
+      <rect x="62" y="412" width="48" height="8" rx="2" fill="var(--dark)"/>
+      <rect x="78" y="296" width="16" height="118" rx="3" fill="var(--steel)"/>
+      <rect x="80" y="296" width="4" height="118" fill="#ffffff" opacity=".35"/>
+      <rect x="56" y="284" width="60" height="12" rx="6" fill="var(--dark)"/>
+      <circle cx="86" cy="392" r="11" fill="#f4f7f5" stroke="var(--dark)" stroke-width="3"/><path d="M86 392 L92 386" stroke="var(--red)" stroke-width="2"/>
+      <path d="M94 404 Q128 400 124 360 Q122 330 112 318" stroke="var(--dark)" stroke-width="4" fill="none"/>
+      <path d="M690 364 H770 L764 420 H696 Z" fill="var(--dark)"/>
+      <rect x="699" y="384" width="62" height="16" fill="var(--red)"/>
+      <rect x="686" y="358" width="88" height="9" rx="3" fill="#cfe7da" opacity=".85"/>
+      <g transform="translate(712 340)"><path d="M0 8 Q0 0 9 0 H15 Q17 4 19 4 Q21 4 23 0 H29 Q38 0 38 8 Q38 16 28 16 Q22 16 20 10 Q19 8 18 10 Q16 16 10 16 Q0 16 0 8Z" fill="url(#lens)"/><path d="M38 6 L52 14" stroke="var(--dark)" stroke-width="3"/></g>
+      <g class="lead-l">
+        <line x1="580" y1="146" x2="640" y2="168"/><line x1="380" y1="250" x2="430" y2="240"/><line x1="86" y1="288" x2="60" y2="250"/>
+        <line x1="330" y1="127" x2="285" y2="92"/><line x1="764" y1="392" x2="800" y2="345"/><line x1="550" y1="114" x2="495" y2="82"/>
+        <line x1="212" y1="300" x2="160" y2="195"/><line x1="568" y1="97" x2="625" y2="62"/><line x1="731" y1="342" x2="705" y2="300"/>
+      </g>
+    </svg>
+    <a class="tag" href="#a1" style="left:76.19%;top:36.52%" title="LED-Frontlicht" aria-label="1 LED-Frontlicht">1</a>
+    <a class="tag" href="#a2" style="left:51.19%;top:52.17%" title="Bügelschloss" aria-label="2 Bügelschloss">2</a>
+    <a class="tag" href="#a3" style="left:7.14%;top:54.35%" title="Standpumpe" aria-label="3 Standpumpe">3</a>
+    <a class="tag" href="#a4" style="left:33.93%;top:20%" title="Sattel" aria-label="4 Sattel">4</a>
+    <a class="tag" href="#a5" style="left:95.24%;top:75%" title="Pflegeset" aria-label="5 Pflegeset">5</a>
+    <a class="tag" href="#a6" style="left:58.93%;top:17.83%" title="Display D18" aria-label="6 Display D18">6</a>
+    <a class="tag" href="#a7" style="left:19.05%;top:42.39%" title="Bremse hinten" aria-label="7 Bremse hinten">7</a>
+    <a class="tag" href="#a8" style="left:74.40%;top:13.48%" title="Handyhalter" aria-label="8 Handyhalter">8</a>
+    <a class="tag" href="#a9" style="left:83.93%;top:65.22%" title="Fahrradbrille" aria-label="9 Fahrradbrille">9</a>
+  </div>
+</section>
+
+<section class="band shops">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Bestellplan nach Shops</h2>
+      <p>Drei Bestellungen. Die vier Fischer-Artikel gehen zusammen in eine, so fällt dort kein Versand an.</p>
+    </div>
+    <div class="col lft">
+      <article class="shop" data-ship="495" data-free="5000">
+        <h3>fischer-bike.com</h3>
+        <p class="meta">Offizieller Fischer-Shop. Ab 50 € versandkostenfrei.</p>
+        <ol>
+          <li class="it" id="a1" data-p="2299"><span class="no">1</span><div><div class="nm">LED-Akku Frontlicht 110 Lux</div><p>Ersatz für das kaputte Vorderlicht. Akkulicht mit USB-C und Universalhalter, laut Shop StVZO-konform.</p><div class="row2"><span class="pill">passt</span><a class="go" href="https://fischer-bike.com/de-de/fischer-led-akku-frontlicht-110-lux?c=328">Zum Shop</a></div></div><span class="pr nw">22,99 €</span></li>
+          <li class="it" id="a3" data-p="1099"><span class="no">3</span><div><div class="nm">Standpumpe Alu mit Manometer</div><p>Für Auto-, Dunlop- und Sclaverand-Ventil, bis 8 bar.</p><div class="row2"><span class="pill">passt</span><a class="go" href="https://fischer-bike.com/de-de/fischer-standpumpe-aluminium-mit-manometer?c=55">Zum Shop</a></div></div><span class="pr nw">10,99 €</span></li>
+          <li class="it" id="a4" data-p="2099"><span class="no">4</span><div><div class="nm">Sattel Touren R.E.Med Memory Foam</div><p>Der Shop nennt keine Modelle. Der Sattel hat die übliche Klemmung.</p><div class="row2"><span class="pill">wahrscheinlich</span><a class="go" href="https://fischer-bike.com/de-de/fischer-sattel-touren-r.e.med-memory-foam">Zum Shop</a></div></div><span class="pr nw">20,99 €</span></li>
+          <li class="it" id="a5" data-p="2499"><span class="no">5</span><div><div class="nm">Nigrin Bike-Care Pflege-Eimer</div><p>Fahrradreiniger 1 l, Kettenreiniger 300 ml, Pflegeöl 100 ml und Schwamm im Eimer mit Deckel.</p><div class="row2"><span class="pill">passt</span><a class="go" href="https://fischer-bike.com/de-de/nigrin-bike-care-pflege-eimer-ketten-reiniger-bike-und-fahrradreiniger-pflegeoel-und-schwamm">Zum Shop</a></div></div><span class="pr nw">24,99 €</span></li>
+        </ol>
+        <div class="ft"><span>Versand</span><span class="nw sh">0,00 €</span></div>
+        <div class="ft t"><span>Bestellung</span><span class="nw st">79,96 €</span></div>
+      </article>
+    </div>
+    <div class="col">
+      <article class="shop" data-ship="495" data-free="0">
+        <h3>fischer-ersatzteile.de</h3>
+        <p class="meta">Ersatzteilshop für Fischer-Räder. Versand 4,95 €.</p>
+        <ol>
+          <li class="it" id="a6" data-p="5999"><span class="no">6</span><div><div class="nm">Display LCD D18, CAN-Bus, Bluetooth</div><p>Vom Fischer-Kundenservice für dieses Rad empfohlen.</p><div class="row2"><span class="pill">von Fischer bestätigt</span><a class="go" href="https://www.fischer-ersatzteile.de/DISPLAY-LCD-D18-CAN-Bus-Bluetooth/65336">Zum Shop</a></div></div><span class="pr nw">59,99 €</span></li>
+          <li class="it" id="a7" data-p="2899"><span class="no">7</span><div><div class="nm">Scheibenbremse hinten, Shimano, vormontiert</div><p>Hebel, Leitung (1700 mm) und Bremssattel, nur als komplettes Set erhältlich. Einbau besser in einer Werkstatt.</p><div class="row2"><span class="pill">von Fischer bestätigt</span><a class="go" href="https://www.fischer-ersatzteile.de/Scheibenbremsanlage-HR-vormontiert-Shimano/65806">Zum Shop</a></div></div><span class="pr nw">28,99 €</span></li>
+        </ol>
+        <div class="ft"><span>Versand</span><span class="nw sh">4,95 €</span></div>
+        <div class="ft t"><span>Bestellung</span><span class="nw st">93,93 €</span></div>
+      </article>
+      <article class="shop" data-ship="449" data-free="9900">
+        <h3>bike-discount.de</h3>
+        <p class="meta">Schloss, Handyhalter und Brille in einem Paket. Versand 4,49 €, ab 99 € kostenlos.</p>
+        <ol>
+          <li class="it" id="a2" data-p="4999"><span class="no">2</span><div><div class="nm">Bügelschloss ABUS Granit 460 mit Halter USH460</div><p>Stiftung Warentest 3/2025: gut (2,3). Der Halter passt an runde Rohre von 15 bis 35 mm, vorher am Rahmen messen. Für dickere Rohre gibt es das Schloss auch mit Halter SH B (20 bis 55 mm).</p><div class="row2"><span class="pill w">Rohr messen</span><a class="go" href="https://www.bike-discount.de/en/abus-granit-460/230-u-lock-incl.-ush460-bracket">Zum Shop</a></div></div><span class="pr nw">49,99 €</span></li>
+          <li class="it" id="a8" data-p="2199"><span class="no">8</span><div><div class="nm">Handyhalter SKS Smartgrab 360</div><p>UVP 24,99 €. Für Lenker bis 35 mm, der des Montis hat 31,8 mm.</p><div class="row2"><span class="pill">passt</span><a class="go" href="https://www.bike-discount.de/en/sks-germany-smartgrab-360-smartphone-holder">Zum Shop</a></div></div><span class="pr nw">21,99 €</span></li>
+          <li class="it" id="a9" data-p="1599"><span class="no">9</span><div><div class="nm">Fahrradbrille uvex sportstyle 223, schwarz</div><p>Weiche Nasenpads und weiche Bügelenden, UVP 24,95 €. Die verspiegelten Gläser (S3) sind für Tageslicht. Für Dämmerung gibt es die Version black grey/clear.</p><div class="row2"><span class="pill">unabhängig vom Rad</span><a class="go" href="https://www.bike-discount.de/de/uvex-sportstyle-223-sportbrille-2">Zum Shop</a></div></div><span class="pr nw">15,99 €</span></li>
+        </ol>
+        <div class="ft"><span>Versand</span><span class="nw sh">4,49 €</span></div>
+        <div class="ft t"><span>Bestellung</span><span class="nw st">92,46 €</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="band notes">
+  <div class="wrap cmp">
+    <p>Preise und Versandkosten vom 10.12.2026, abgelesen auf den Shop-Seiten. Bis zum Kauf können sie sich ändern.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const eur = c => (c/100).toFixed(2).replace('.',',') + ' €';
+  let goods = 0, ship = 0;
+  for (const s of document.querySelectorAll('.shop')) {
+    const sub = [...s.querySelectorAll('.it')].reduce((a, i) => a + Number(i.dataset.p), 0);
+    const free = Number(s.dataset.free);
+    const sh = free && sub >= free ? 0 : Number(s.dataset.ship);
+    s.querySelector('.sh').textContent = eur(sh);
+    s.querySelector('.st').textContent = eur(sub + sh);
+    goods += sub; ship += sh;
+  }
+  document.getElementById('sumBig').textContent = eur(goods + ship);
+  document.getElementById('sumSub').textContent = 'Artikel ' + eur(goods) + ' und Versand ' + eur(ship);
+}
+</script>
+</body>
+</html>
