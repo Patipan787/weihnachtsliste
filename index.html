@@ -249,8 +249,8 @@ h2{font-size:clamp(30px,3.6vw,40px);font-weight:700;margin:0 0 6px}
   document.getElementById('sumSub').textContent = 'Artikel ' + eur(goods) + ' und Versand ' + eur(ship);
 
   // Supabase: Projekt-URL und Publishable Key (öffentlich, darf in die Seite).
-  const SB_URL = '';
-  const SB_KEY = '';
+  const SB_URL = 'https://oasqvoiuuoxyjbegldjg.supabase.co';
+  const SB_KEY = 'sb_publishable_p2qKnLS9tFoqLKJSvHDWaQ_ktL4tArC';
   const online = SB_URL && SB_KEY;
   const api = SB_URL + '/rest/v1/votes';
   const hdr = {apikey: SB_KEY, 'Content-Type': 'application/json'};
